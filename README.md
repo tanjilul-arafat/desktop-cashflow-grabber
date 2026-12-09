@@ -7,7 +7,6 @@ Desktop UI automation tool with a Tkinter operator console for scheduling and ba
 ---
 
 ## Preview
-## Preview
 
 ![Sanitized Cash Flow Grabber GUI and Run Completed Summary](./run-summary-demo.jpg)
 
@@ -102,4 +101,5 @@ python -m PyInstaller --clean --noconfirm .\CashflowGrabber.spec
 ```
 
 Place your local `grabber_config.json` alongside `CashflowGrabber.exe` (or in the project root folder); secrets remain runtime-only via GUI or environment variables.
+
 
